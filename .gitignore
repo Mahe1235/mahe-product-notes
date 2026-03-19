@@ -1,0 +1,26 @@
+# Obsidian settings - track config, ignore volatile workspace files
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/.obsidian-git-data
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Packaged skills (build artifacts — regenerate with package.ps1)
+dist/
+*.zip
+*.skill
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Obsidian plugins cache (if any)
+.obsidian/plugins/*/data.json
+.trash/
